@@ -32,7 +32,7 @@ Exploratory analysis of management-related Reddit discussion over four years. In
 
 A look at AI-related session topics across five years of public SIOP conference programs. Combines data collection, cleaning, and an interactive way to explore the patterns and examples behind them.
 
-[SIOP Wrapped demo](https://github.com/tristowww/siop-conference-data-viz/releases/tag/siop-wrapped-v1) · [SQL query](https://github.com/tristowww/siop-conference-data-viz/blob/main/scripts/siop_wrapped.sql) · [Interactive visualization](https://tristowww.github.io/siop-conference-data-viz/) · [Code and data workflow](https://github.com/tristowww/siop-conference-data-viz)
+[Play SIOP Wrapped](https://tristowww.github.io/siop-conference-data-viz/wrapped.html) · [SQL query](https://github.com/tristowww/siop-conference-data-viz/blob/main/scripts/siop_wrapped.sql) · [Interactive visualization](https://tristowww.github.io/siop-conference-data-viz/) · [Code and data workflow](https://github.com/tristowww/siop-conference-data-viz)
 
 ### Zero-shot Model Evaluation
 
